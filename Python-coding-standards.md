@@ -32,6 +32,18 @@ def binary_search_recursive(items, search_item, first, last):
             return binary_search_recursive(items, search_item, first, last)
 ```
 
+# Naming conventions
+
+
+|   | Guidance (mainly based on PEP8) | Example |
+-- | -- | --
+| Variables/Parameters | Names in lowercase with underscores | user_name |
+| Constants | Names in uppercase with underscores | LONDON_WEIGHTING |
+| Functions/Methods | Names in lowercase with underscores | calculate_pay |
+| Strings | Use double quotes |   |
+| Characters | n/a |   |
+| Classes | Class names are PascalCase | class UtilityVehicle |
+
 
 # Comment for xxxx
 
@@ -40,4 +52,7 @@ def binary_search_recursive(items, search_item, first, last):
 # Developed to be used alongside Isaac Computer Science,
 # part of the National Centre for Computing Education
 # Usage licensed under CC BY-SA 4
-```
+
+# Naming conventions
+
+
