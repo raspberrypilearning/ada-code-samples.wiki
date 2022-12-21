@@ -54,6 +54,6 @@ This exemplar code for C# in the GitHub version should also include the Main() m
 
 # Comments
 
-* Single line comment (//) above function with important information about it
-* All comments: Space after “//”, capital letter at start and no full stop
+* Single line comment (//) above function with important information about the function
+* All comments: Space after "//", capital letter at start and no full stop
 
