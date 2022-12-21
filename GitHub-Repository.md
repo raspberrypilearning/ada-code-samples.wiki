@@ -1,0 +1,14 @@
+# Repository
+
+https://github.com/raspberrypilearning/code-samples
+
+# GitHub structure
+
+* Each **topic** has a folder, e.g. recursion.
+* Within each topic folder, there is a folder for each **concept** page, e.g. recursion-basics
+* Within each concept folder there is a folder for each **programming language**, e.g. python
+* Within each code folder there is one or more code samples with meaningful names, e.g. `sum_to_n_iterative.py`
+
+Thus, the full path for the file `sum_to_n_iterative.py` is: 
+
+`recursion/recursion-basics/python/sum_to_n_iteractive.py`
