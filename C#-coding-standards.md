@@ -23,3 +23,18 @@ public static int BinarySearchRecursive(int[] items, int searchItem, int first, 
 ```
 
 This exemplar code for C# in the GitHub version should also include the Main() method, initial values and call to BinarySearchRecursive().
+
+# Naming conventions
+
+|  | Guidance | Example |
+|-- | -- | -- |
+|Namespace | Always IsaacCodeSamples (PascalCase) |
+|Class | Concept name in PascalCase | public class int BinarySearch |
+|Methods | Name should reflect the purpose of the method in PascalCase | BinarySearchRecursive |
+|Variables/ Parameters | camelCase | totalPay |
+|Constants | Constants should be declared const if possible and use PascalCase | HourlyRate |
+|Strings | Use double quotes |  | 
+|Characters | Use single quotes |   |
+
+
+
