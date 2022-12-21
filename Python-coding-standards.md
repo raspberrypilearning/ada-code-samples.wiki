@@ -71,6 +71,18 @@ Use f-strings, e.g.
 * Position import statements at the top of the module (below licence info)
 * If a single function is needed, use a specific import, e.g. from math import randint. Otherwise import whole module, e.g. import math (and then prefix all functions with the name of the module, e.g. math.randint.
 
+# Main function
+
+* On the platform do **not** use `if __name__ == "__main__":` 
+* On GitHub, use `if __name__ == "__main__":` to call a function named `main` or another sensibly named function that will be the first function to be executed when the module is run.
+
+* When `if __name__ == "__main__":` is used, this comment should always be added immediately before the statement:
+
+```
+# This code will run if this file is executed directly
+# i.e. not called by another program
+```
+
 # Comment for top of GitHub file
 
 ```
