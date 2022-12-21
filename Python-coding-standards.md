@@ -74,7 +74,7 @@ Use f-strings, e.g.
 # Main function
 
 * On the platform do **not** use `if __name__ == "__main__":` (unless needed to meet a learning objective).
-* On GitHub, always use `if __name__ == "__main__":`. The statements that follow should call a function named `main` (or another sensibly named function) or occasionally to provide initial code to be executed when a module is run..
+* On GitHub, always use `if __name__ == "__main__":`. The statements that follow should call a function named `main` (or another sensibly named function) or occasionally provide initial code to be executed when a module is run.
 
 * When `if __name__ == "__main__":` is used, this comment should always be added immediately before the statement:
 
