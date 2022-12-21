@@ -31,8 +31,9 @@ This exemplar code for C# in the GitHub version should also include the Main() m
 |Namespace | Always IsaacCodeSamples (PascalCase) |
 |Class | Concept name in PascalCase | BinarySearch |
 |Methods | Name should reflect the purpose of the method in PascalCase | BinarySearchRecursive |
-|Variables/Parameters | camelCase | totalPay |
-|Constants | Constants should be declared const if possible and use PascalCase | HourlyRate |
+|Parameters | camelCase | totalPay |
+|Variables | camelCase | totalPay |
+|Constants | Constants should be declared const and use PascalCase | HourlyRate |
 |Strings | Use double quotes |  | 
 |Characters | Use single quotes |   |
 
