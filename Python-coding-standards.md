@@ -1,11 +1,6 @@
 # Exemplar code
 
 ```
-# Raspberry Pi Foundation
-# Developed to be used alongside Isaac Computer Science,
-# part of the National Centre for Computing Education
-# Usage licensed under CC BY-SA 4
-
 def binary_search_recursive(items, search_item, first, last):
     """A recursive binary search algorithm"""
 
@@ -38,4 +33,11 @@ def binary_search_recursive(items, search_item, first, last):
 ```
 
 
+# Comment for xxxx
 
+```
+# Raspberry Pi Foundation
+# Developed to be used alongside Isaac Computer Science,
+# part of the National Centre for Computing Education
+# Usage licensed under CC BY-SA 4
+```
