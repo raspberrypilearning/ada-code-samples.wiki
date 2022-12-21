@@ -44,6 +44,25 @@ def binary_search_recursive(items, search_item, first, last):
 | Characters | n/a |   |
 | Classes | Class names are PascalCase | class UtilityVehicle |
 
+# Spaces
+
+* Code blocks - use 4 spaces per indentation level
+* No space between function identifier and parameter list
+* No space on function calls between function identifier and arguments
+* Leave space on either side of operators
+* Leave space after commas in lists
+* Use white space (single line) if it helps readability
+* Two lines between functions (or methods)
+
+# Comments
+
+* Single line docstring (triple quoted) with important information
+* In-line comments: 2 spaces before # and 1 after
+* All comments: Capital letter at start and no full stop
+
+# String formatting
+
+
 
 # Comment for xxxx
 
