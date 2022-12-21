@@ -34,8 +34,8 @@ This exemplar code for C# in the GitHub version should also include the Main() m
 |Parameters | camelCase | totalPay |
 |Variables | camelCase | totalPay |
 |Constants | Constants should be declared const and use PascalCase | HourlyRate |
-|Strings | Use double quotes |  | 
-|Characters | Use single quotes |   |
+|Strings | Must use double quotes | "Hello world"  | 
+|Characters | Must use single quotes | 'H'   |
 
 
 
