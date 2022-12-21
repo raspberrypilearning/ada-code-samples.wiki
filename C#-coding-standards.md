@@ -21,3 +21,5 @@ public static int BinarySearchRecursive(int[] items, int searchItem, int first, 
     }
 }
 ```
+
+This exemplar code for C# in the GitHub version should also include the Main() method, initial values and call to BinarySearchRecursive().
