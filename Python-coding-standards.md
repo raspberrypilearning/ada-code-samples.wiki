@@ -62,9 +62,16 @@ def binary_search_recursive(items, search_item, first, last):
 
 # String formatting
 
+Use f-strings, e.g.
 
+`print(f"The sum of 1 to {n} is {result}")`
 
-# Comment for xxxx
+# Import statements
+
+* Position import statements at the top of the module (below licence info)
+* If a single function is needed, use a specific import, e.g. from math import randint. Otherwise import whole module, e.g. import math (and then prefix all functions with the name of the module, e.g. math.randint.
+
+# Comment for top of GitHub file
 
 ```
 # Raspberry Pi Foundation
