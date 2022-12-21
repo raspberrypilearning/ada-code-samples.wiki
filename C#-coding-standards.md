@@ -57,3 +57,26 @@ This exemplar code for C# in the GitHub version should also include the Main() m
 * Single line comment (//) above function with important information about the function
 * All comments: Space after "//", capital letter at start and no full stop
 
+# Main method
+
+* All C# examples use the `Main` method as their entry point. `Main` can be used for the whole program if the intended use is a basic programming construct. 
+
+* `Main` has the signature: `public static void Main()` as shown in the example below.
+
+```
+// The main method is the entry point for all C# programs
+public static void Main() {
+   int n = 6;
+   int result = SumToN(n);
+   string output = $"The sum of 1 to {n.ToString()} is {result.ToString()}";
+   Console.WriteLine(output);
+}
+```
+
+# Comment above Main method
+
+`// The Main method is the entry point for all C# programs`
+
+* GitHub - this comment should **always** appear above the `Main` method.
+* Platform - this comment should **not** be included in the version on the platform. 
+
